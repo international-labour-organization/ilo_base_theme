@@ -110,6 +110,9 @@
   </div>
 {% endblock %}
 {% block footer %}
+  {# Allow override of footer logo in subtheme. #}
+  {% set logo_footer = logo_footer|default(ilo_asset_path ~ "/logo_" ~ ilo_logo_language ~ "_horizontal_white.svg") %}
+
   {% set footer_primary_links = footer_primary_links|default([
     {
       label: "Contact us"|t,
@@ -117,27 +120,31 @@
     }]) %}
   {% set footer_secondary_links = footer_secondary_links|default([
     {
-      label: "Privacy policy"|t,
-      url: "https://www.ilo.org/global/privacy-policy/lang--en/index.htm"
+      label: "Rights and permissions"|t,
+      url: "https://www.ilo.org/rights-and-permissions"|t
     },
     {
       label: "Disclaimer"|t,
-      url: "https://www.ilo.org/global/disclaimer/lang--en/index.htm"
+      url: "https://www.ilo.org/disclaimer"|t
+    },
+    {
+      label: "Privacy policy"|t,
+      url: "https://www.ilo.org/privacy-policy"|t
+    },
+    {
+      label: "Accessibility statement"|t,
+      url: "https://www.ilo.org/accessibility-statement"|t
     },
     {
       label: "Fraud alert"|t,
-      url: "https://www.ilo.org/global/about-the-ilo/fraud-alert/lang--en/index.htm"
-    },
-    {
-      label: "Terms and conditions"|t,
-      url: "https://www.ilo.org/global/terms-and-conditions/lang--en/index.htm"
+      url: "https://www.ilo.org/fraud-alert"|t
     }
   ]) %}
   {% set subscribe_link = subscribe_link|default('https://adestra.ilo.org/k/Ilo/news_updates') %}
   {{ pattern('footer', {
     logo: {
       "alt": "ILO Logo"|t,
-      "url": ilo_asset_path ~ "/logo_en_horizontal_white.svg"
+      "url": logo_footer
     },
     tagline: "Advancing social justice, promoting decent work"|t,
     subtagline: "ILO is a specialized agency of the United Nations"|t,

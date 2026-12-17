@@ -1,3 +1,7 @@
+## Release 1.7.1 (17-12-2026)
+
+- [GH-96](https://github.com/international-labour-organization/ilo_base_theme/issues/96): Footer updates.
+
 ## Release 1.7.0 (27-11-2026)
 
 - [GH-93](https://github.com/international-labour-organization/ilo_base_theme/issues/93): Upgrade @ilo-org/twig to 1.19.0.
