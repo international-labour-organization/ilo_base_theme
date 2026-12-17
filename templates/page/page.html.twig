@@ -120,20 +120,24 @@
     }]) %}
   {% set footer_secondary_links = footer_secondary_links|default([
     {
-      label: "Privacy policy"|t,
-      url: "https://www.ilo.org/global/privacy-policy/lang--en/index.htm"
+      label: "Rights and permissions"|t,
+      url: "https://www.ilo.org/rights-and-permissions"|t
     },
     {
       label: "Disclaimer"|t,
-      url: "https://www.ilo.org/global/disclaimer/lang--en/index.htm"
+      url: "https://www.ilo.org/disclaimer"|t
+    },
+    {
+      label: "Privacy policy"|t,
+      url: "https://www.ilo.org/privacy-policy"|t
+    },
+    {
+      label: "Accessibility statement"|t,
+      url: "https://www.ilo.org/accessibility-statement"|t
     },
     {
       label: "Fraud alert"|t,
-      url: "https://www.ilo.org/global/about-the-ilo/fraud-alert/lang--en/index.htm"
-    },
-    {
-      label: "Terms and conditions"|t,
-      url: "https://www.ilo.org/global/terms-and-conditions/lang--en/index.htm"
+      url: "https://www.ilo.org/fraud-alert"|t
     }
   ]) %}
   {% set subscribe_link = subscribe_link|default('https://adestra.ilo.org/k/Ilo/news_updates') %}
