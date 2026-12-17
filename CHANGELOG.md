@@ -1,6 +1,6 @@
 ## Release 1.7.1 (17-12-2026)
 
-- [GH-96](https://github.com/international-labour-organization/ilo_base_theme/issues/96): Display the footer logo in the current language.
+- [GH-96](https://github.com/international-labour-organization/ilo_base_theme/issues/96): Footer updates.
 
 ## Release 1.7.0 (27-11-2026)
 
